@@ -45,8 +45,7 @@
 
 /* Ensure proper viewport for PWA */
 html, body, #root {
-  height: 100%;
-  overflow: hidden;
+  height: 100%; 
 }
 
 body {
