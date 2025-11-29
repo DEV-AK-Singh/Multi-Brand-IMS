@@ -13,6 +13,8 @@ import { BulkQRGenerator } from './components/qr/BulkQRGenerator';
 import { useLocalStorage } from './hooks/useLocalStorage';
 import { mockBrands, mockProducts } from './data/mockData';
 import type { Brand, Product, CartItem, User, Notification as NotificationType } from './types';
+import { InstallPrompt } from './components/pwa/InstallPrompt';
+import { OfflineIndicator } from './components/pwa/OfflineIndicator';
 
 const App: React.FC = () => {
   // State management
@@ -446,6 +448,9 @@ const App: React.FC = () => {
         <main className="flex-1 p-4 sm:p-6 lg:p-8 overflow-auto">
           <div className="max-w-7xl mx-auto w-full">
             {renderCurrentView()}
+            {/* PWA Components */}
+            <InstallPrompt />
+            <OfflineIndicator />
           </div>
         </main>
       </div>
